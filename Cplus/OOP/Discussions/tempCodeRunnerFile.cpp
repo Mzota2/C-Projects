@@ -1,0 +1,1 @@
+ cout << student1.age << endl << student1.fullname << endl << student1.major << endl;

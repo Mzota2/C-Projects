@@ -1,0 +1,35 @@
+Left child: 2 * i + 1
+Right child: 2 * i + 2
+Parent: (i – 1) / 2
+
+HEAP OPERATIONS
+
+Insert: Adds a new element to the heap while maintaining the heap property (either min or max heap ordering).
+
+Extract Min/Max: Removes and returns the minimum/maximum element from the heap.
+
+Peek: Returns the minimum/maximum element without removing it.
+
+Heapify: Reorganizes a subtree for a given node to ensure the heap property holds.
+
+
+Delete: Removes a specific element from the heap.
+
+Increase/Decrease Key: Changes the value of an existing element in the heap.
+
+Build Heap: Converts an array into a proper min or max heap.
+
+
+         1
+    2         3
+4      5    6    7
+
+
+
+
+Min-Heap: 
+Max-Heap
+
+        7
+  6           5
+4    3     2     1
